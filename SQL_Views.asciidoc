@@ -1,0 +1,16 @@
+SQL_VIEWS:
+-----------------------------------------------------------------------------------------------------------
+In SQL, a view is a virtual table based on the result-set of an SQL statement.
+
+A view contains rows and columns, just like a real table. The fields in a view are fields from one or more real tables in the database.
+
+Types of View
+There are two types of view,
+
+Simple View
+Complex View
+
+
+https://www.studytonight.com/dbms/sql-views.php
+https://www.w3schools.com/sql/sql_view.asp
+
