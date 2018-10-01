@@ -1,0 +1,18 @@
+Indexes:
+
+--------------------------------------------------------------------------------------------------
+
+Indexes are schea objects for speeding up the retrival of row by using a pointers.
+indexes improves performaces of queries
+
+
+
+Unique Indexes :+1: 
+
+they are same asPK constraints they aceept NULL values
+
+https://www.ibm.com/support/knowledgecenter/en/SSEPGG_11.1.0/com.ibm.db2.luw.admin.dbobj.doc/doc/c0061097.html
+
+B-Tree and Bitmap Indexes:
+
+http://www.dba-oracle.com/t_difference_between_btree_and_bitmap_index.htm
