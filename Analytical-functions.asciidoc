@@ -1,0 +1,21 @@
+Analytical functions
+
+---------------------------------------------------------------------------------------------------
+
+ORDER BY
+GROUPBY
+OVER(PARTITION BY)
+ROW_NUMBER():
+Ranking functions provide a very good feature of assigning numbering to the records in the result set in SQL. Row_Number is one of these functions available in SQL Server that allows us to assign rankings or numbering to the rows of the result set data. Different values are assigned to different rows, based on the type of ranking function used. They are basically of the following types:
+
+
+Row_Number
+Rank
+Dense_Rank
+NTile
+In this article, we will be discussing the use of the Row_Number function.
+
+To understand this concept of ranking, we need to first understand the syntax of it. The syntax is :
+Rank() Over ( {Partition_By_Clause} Order_By_Clause) 
+
+https://www.c-sharpcorner.com/UploadFile/b1df45/row-number-function-in-sql-server/
