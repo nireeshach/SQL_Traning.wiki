@@ -1,0 +1,1 @@
+SQL interval analytical function is used in datatime . to metion range or between months or days
